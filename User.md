@@ -1,4 +1,4 @@
-# User
+## Properties
 name `string`
 >user`s name
 
