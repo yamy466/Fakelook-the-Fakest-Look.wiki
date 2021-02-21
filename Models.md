@@ -1,3 +1,13 @@
+## Shortcuts
+* [Group](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#group)
+* [Like](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#like)
+* [Location](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#location)
+* [Member](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#member-)
+* [Picture](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#picture)
+* [Post](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#post)
+* [Tag](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#tag)
+* [User](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#user)
+
 ## Group
 * id `int` `PK`
 >Group's id
