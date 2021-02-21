@@ -1,5 +1,5 @@
 ## Shortcuts
-* [Group](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#group)
+* [Group](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#group)
 * [Like](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#like)
 * [Location](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#location)
 * [Member](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#member-)
