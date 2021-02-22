@@ -1,4 +1,5 @@
 ## Shortcuts
+* [Comment](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/_edit#comment)
 * [Group](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#group)
 * [Like](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#like)
 * [Location](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#location)
@@ -7,6 +8,32 @@
 * [Post](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#post)
 * [Tag](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#tag)
 * [User](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#user)
+
+## Comment
+* id `int` `PK`
+>Comment's id
+
+***
+
+* postId `int` `FK`
+>The post's id that the comment wrote on
+
+***
+
+* userId `int` `FK`
+>The user's id that wrote the comment
+
+***
+
+* likes `int[]`
+>Array of likes id that liked the comment
+
+***
+
+* text `string`
+>The text of the comment
+
+*** 
 
 ## Group
 * id `int` `PK`
