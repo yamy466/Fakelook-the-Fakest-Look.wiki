@@ -1,6 +1,6 @@
 # Routes
 ## /posts
-| Type  | Route | Props | Discription |
+| Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
 | GET | /get  | `postId : int` | get post by post id |
 | POST  | /post  | `post : Post` | save new post |
