@@ -1,31 +1,21 @@
 # Routes
 ## /fakelook
-* ### /login
-`name : string` `password : string`
-> login with name and password
-
-* ### /register
-`user : User`
-> register to fakelook with given user
-
-* ### /logout
-`userId : int`
-> logout from fakelook with given user id
-
-* ### /reset
-`userId : int` `newPassword : string`
-> replace the password of the user with the given id, with the given new password
+| Type  | Route | Props | Description |
+| --- | ---- | ---- | ----- |
+| POST | /login  | `name : string` `password : string` | login with name and password |
+| POST  | /register  | `user : User` | register to fakelook with given user |
+| GET | /logout | `userId : int` | update existing post with the given post |
+| DELETE | /reset  | `userId : int` `newPassword : string` | replace the password of the user with the given id, with the given new password |
 
 ***
-
 ## /google
-* ### /login
-`name : string` `password : string`
-> login with google authentication service
+| Type  | Route | Props | Description |
+| --- | ---- | ---- | ----- |
+| POST | /login  | `name : string` `password : string` | login with google authentication service |
 
 ***
 
 ## /facebook
-* ### /login
-`name : string` `password : string`
-> login with facebook authentication service
+| Type  | Route | Props | Description |
+| --- | ---- | ---- | ----- |
+| POST | /login  | `name : string` `password : string` | login with facebook authentication service |
