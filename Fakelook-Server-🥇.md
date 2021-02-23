@@ -1,3 +1,5 @@
+The only server with connection to the client side.
+Resposible to make requests to all other services.
 # Routes
 ## /posts
 | Type  | Route | Props | Description |
