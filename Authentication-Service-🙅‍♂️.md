@@ -11,11 +11,11 @@
 ## /google
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
-| POST | /login  | `name : string` `password : string` | login with google authentication service |
+| POST | /login  | ? | login with google authentication service |
 
 ***
 
 ## /facebook
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
-| POST | /login  | `name : string` `password : string` | login with facebook authentication service |
+| POST | /login  | ? | login with facebook authentication service |
