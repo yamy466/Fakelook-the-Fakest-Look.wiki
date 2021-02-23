@@ -50,6 +50,11 @@
 
 ***
 
+* users `int[]`
+>Array of users id that are members of the group
+
+***
+
 ## Like
 * id `int` `PK`
 >like's id
