@@ -2,6 +2,7 @@ The only server with connection to the client side.
 Resposible to make requests to all other services.
 # Routes
 ## /posts
+> posts managment
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
 | GET | /get  | `postId : int` | get post by post id |
@@ -36,3 +37,9 @@ Resposible to make requests to all other services.
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
 | POST | /login  | `name : string` `password : string` | login with facebook authentication service |
+
+***
+
+## /users
+> users managment
+
