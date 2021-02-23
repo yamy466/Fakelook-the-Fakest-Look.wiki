@@ -3,6 +3,7 @@ Resposible to make requests to all other services.
 # Routes
 ## /posts
 > posts managment
+
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
 | GET | /get  | `postId : int` | get post by post id |
@@ -43,3 +44,9 @@ Resposible to make requests to all other services.
 ## /users
 > users managment
 
+| Type  | Route | Props | Description |
+| --- | ---- | ---- | ----- |
+| GET | /{id} | `id : int` | get user by id |
+| POST  | /new | `user : User` | validate given user and save it  |
+| PUT | /update | `user : User` | update existing user with the given user |
+| DELETE | /{id} | `id : int` | delete the user with the given id |
