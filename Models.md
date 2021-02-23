@@ -3,7 +3,6 @@
 * [Group](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#group)
 * [Like](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#like)
 * [Location](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#location)
-* [Member](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#member-)
 * [Picture](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#picture)
 * [Post](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#post)
 * [Tag](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#tag)
@@ -43,11 +42,6 @@
 
 * userId `int` `FK`
 >The id of the creator user of the group
-
-***
-
-* members `int[]`
->????????????????????????????????????
 
 ***
 
