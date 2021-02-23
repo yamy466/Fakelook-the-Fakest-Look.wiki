@@ -30,14 +30,14 @@ Resposible to make requests to all other services.
 
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
-| POST | /login  | `name : string` `password : string` | login with google authentication service |
+| POST | /login  | `???????` | login with google authentication service |
 
 * ### /facebook
 > routes for facebook authentication managment
 
 | Type  | Route | Props | Description |
 | --- | ---- | ---- | ----- |
-| POST | /login  | `name : string` `password : string` | login with facebook authentication service |
+| POST | /login  | `???????` | login with facebook authentication service |
 
 ***
 
