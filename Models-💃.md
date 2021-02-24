@@ -45,8 +45,8 @@
 | pictureId | `int` | FK | The post's picture id |
 | locationId | `int` | FK |The id of the location where the post posted |
 | text | `string?` | - | The text of the post |
-| latitude | `float` | - | Location's latitude |
-| longitude | `float` | - | Location's longitude |
+| latitude | `float` | - | The latitude of the post's location |
+| longitude | `float` | - | The longitude of the post's location |
 | likes | `int[]?` | - | Array of likes id that the post got |
 | postedTime | `Date` | - | The time that the post was posted |
 | tags | `string[]?` | - | The text of the post's tags |
