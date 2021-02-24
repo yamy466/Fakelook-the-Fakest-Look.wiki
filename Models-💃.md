@@ -51,7 +51,6 @@
 | Name | Type | PK / FK | Description |
 | --- | ---- | ---- | ----- |
 | id | `int` | PK | Post's id |
-| postId | `int` | FK | The id of the post that the picture was posted on |
 | userId | `int` | FK | The id of the user who posted the post |
 | pictureId | `int` | FK | The post's picture id |
 | locationId | `int` | FK |The id of the location where the post posted |
