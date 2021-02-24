@@ -28,16 +28,6 @@
 
 ***
 
-## Location
-| Name | Type | PK / FK | Description |
-| --- | ---- | ---- | ----- |
-| id | `int` | PK | Loaction's id |
-| postId | `int` | FK | The id of the post that the location is associated with |
-| latitude | `float` | - | Location's latitude |
-| longitude | `float` | - | Location's longitude |
-
-***
-
 ## Picture
 | Name | Type | PK / FK | Description |
 | --- | ---- | ---- | ----- |
