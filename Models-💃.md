@@ -4,7 +4,7 @@
 * [Like](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#like)
 * [Location](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#location)
 * [Picture](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#picture)
-* [Post](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#post)
+* [Post](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models-%F0%9F%92%83/#post)
 * [Tag](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#tag)
 * [User](https://github.com/yamy466/Fakelook-the-Fakest-Look/wiki/Models/#user)
 
