@@ -43,7 +43,6 @@
 | id | `int` | PK | Post's id |
 | userId | `int` | FK | The id of the user who posted the post |
 | pictureId | `int` | FK | The post's picture id |
-| locationId | `int` | FK |The id of the location where the post posted |
 | text | `string?` | - | The text of the post |
 | latitude | `float` | - | The latitude of the post's location |
 | longitude | `float` | - | The longitude of the post's location |
